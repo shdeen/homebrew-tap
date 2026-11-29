@@ -1,9 +1,9 @@
 cask "saferm" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.1.0"
-  sha256 arm:   "941cd99e033085b913da342aa3a21e790c783ee42a527427cf3c09a2bcd7c49e",
-         intel: "9075f206da45afae66c706cdb21d6ced58dada73cb3842576e1403c775ee006a"
+  version "0.2.0"
+  sha256 arm:   "2530b3d8c470f590d34e2511b7b3abc913255d5c6fb1368fa21ef7ca14727c91",
+         intel: "8cd0b5bc94d71dc111b9158c6f534a18e25b0affc2611562608c8ae0b4242800"
 
   url "https://github.com/shdeen/saferm/releases/download/v#{version}/saferm_#{version}_darwin_#{arch}.dmg"
   name "SafeRM"
